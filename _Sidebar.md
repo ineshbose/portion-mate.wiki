@@ -7,5 +7,5 @@
   * [15-10-2021](2021-10-15)
   * [22-10-2021](2021-10-22)
 * Specifications
-  * [Requirements](requirements.md)
-  * [Users](users.md)
+  * [Requirements](requirements)
+  * [Users](users)
