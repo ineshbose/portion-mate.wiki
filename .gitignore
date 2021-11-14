@@ -23,4 +23,7 @@ venv.bak/
 *.log
 *.tsbuildinfo
 .cache
-.eslintcache
+.eslintcacherequirements.txt
+index.md
+.gitignore
+README.md
