@@ -27,3 +27,6 @@ venv.bak/
 index.md
 .gitignore
 README.md
+*.t.md
+*.ts
+*.js
