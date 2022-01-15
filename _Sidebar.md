@@ -22,15 +22,11 @@
   * [2021-12-10](2021-12-10)
   * [2021-12-17](2021-12-17)
   * [2021-12-17](2021-12-17)
+  * [2022-01-14](2022-01-14)
+  * [2022-01-14](2022-01-14)
   * [generate](generate)
   * [meetings.t](meetings.t)
-* Node_modules
-  * [*](*)
-* [package](package)
-* [pyproject](pyproject)
 * Specifications
   * [Requirements](Requirements)
   * [Users](Users)
   * [Wireframes](Wireframes)
-* [tsconfig.eslint](tsconfig.eslint)
-* [tsconfig](tsconfig)

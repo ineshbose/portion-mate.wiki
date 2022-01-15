@@ -23,10 +23,14 @@ venv.bak/
 *.log
 *.tsbuildinfo
 .cache
-.eslintcacherequirements.txt
-index.md
+.eslintcacheindex.md
 .gitignore
 README.md
 *.t.md
 *.ts
 *.js
+package.json
+tsconfig.eslint.json
+tsconfig.json
+pyproject.toml
+node_modules
