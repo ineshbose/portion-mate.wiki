@@ -13,12 +13,7 @@
   * [2021-12-10](2021-12-10)
   * [2021-12-17](2021-12-17)
   * [2022-01-14](2022-01-14)
-* [package](package)
-* [pyproject](pyproject)
-* [requirements](requirements)
 * Specifications
   * [Requirements](Requirements)
   * [Users](Users)
   * [Wireframes](Wireframes)
-* [tsconfig.eslint](tsconfig.eslint)
-* [tsconfig](tsconfig)

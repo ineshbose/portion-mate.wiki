@@ -3,8 +3,8 @@ index.md
 README.md
 **/*.t.md
 **/*.ts
-**/*.js
 **/*.json
-**/*.toml
-**/*.txt
+*.json
+*.toml
+*.txt
 node_modules
