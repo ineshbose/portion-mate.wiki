@@ -26,7 +26,12 @@
   * [2022-01-14](2022-01-14)
   * [generate](generate)
   * [meetings.t](meetings.t)
+* [package](package)
+* [pyproject](pyproject)
+* [requirements](requirements)
 * Specifications
   * [Requirements](Requirements)
   * [Users](Users)
   * [Wireframes](Wireframes)
+* [tsconfig.eslint](tsconfig.eslint)
+* [tsconfig](tsconfig)
