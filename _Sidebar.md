@@ -1,6 +1,7 @@
 <h3>🙌 Portion Mate</h3>
 
 * [Home](home)
+* [Ethics Checklist](Ethics Checklist)
 * Meetings
   * [2021-10-01](2021-10-01)
   * [2021-10-08](2021-10-08)
