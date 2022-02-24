@@ -1,6 +1,10 @@
 <h3>🙌 Portion Mate</h3>
 
 * [Home](home)
+* [Development](Development)
+* [FAQ](FAQ)
+* [GetStarted](GetStarted)
+* [Terms](Terms)
 * Important
   * [Ethics](Ethics)
   * [Status](Status)
@@ -19,6 +23,11 @@
   * [2022-01-21](2022-01-21)
   * [2022-01-28](2022-01-28)
   * [2022-02-04](2022-02-04)
+* Navigation
+  * [Home](Home)
+  * [Journal](Journal)
+  * [Resources](Resources)
+  * [Stats](Stats)
 * Specifications
   * [Requirements](Requirements)
   * [Users](Users)
