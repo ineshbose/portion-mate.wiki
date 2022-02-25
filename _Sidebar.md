@@ -3,7 +3,6 @@
 * [Home](home)
 * [Development](Development)
 * [FAQ](FAQ)
-* [GetStarted](GetStarted)
 * [Terms](Terms)
 * Important
   * [Ethics](Ethics)
@@ -24,11 +23,7 @@
   * [2022-01-28](2022-01-28)
   * [2022-02-04](2022-02-04)
   * [2022-02-11](2022-02-11)
-* Navigation
-  * [Home](Home)
-  * [Journal](Journal)
-  * [Resources](Resources)
-  * [Stats](Stats)
+  * [2022-02-25](2022-02-25)
 * Specifications
   * [Requirements](Requirements)
   * [Users](Users)
