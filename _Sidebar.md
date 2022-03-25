@@ -6,6 +6,8 @@
 * [Terms](Terms)
 * Important
   * [Ethics](Ethics)
+  * [GitLogs](GitLogs)
+  * [LogTable](LogTable)
   * [Status](Status)
 * Meetings
   * [2021-10-01](2021-10-01)
@@ -24,6 +26,10 @@
   * [2022-02-04](2022-02-04)
   * [2022-02-11](2022-02-11)
   * [2022-02-25](2022-02-25)
+  * [2022-03-04](2022-03-04)
+  * [2022-03-09](2022-03-09)
+  * [2022-03-16](2022-03-16)
+  * [2022-03-23](2022-03-23)
 * Specifications
   * [Requirements](Requirements)
   * [Users](Users)
