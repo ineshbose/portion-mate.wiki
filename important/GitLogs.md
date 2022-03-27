@@ -312,3 +312,8 @@
 ## 26 March 2022
 
 * *11:55* Chore ([919c475](https://github.com/ineshbose/portion-mate/commit/919c47597652bbc0917799ba22ca43db64d29c46))
+
+## 27 March 2022
+
+* *02:07* Tests written for django ([916ee86](https://github.com/ineshbose/portion-mate/commit/916ee86c102e733d1c0e205d2d89d3194979bb24))
+* *14:30* Survey data ([c5132dc](https://github.com/ineshbose/portion-mate/commit/c5132dc48a252acb1f083322af5dc7a0cecb2448))
