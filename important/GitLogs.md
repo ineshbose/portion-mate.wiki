@@ -317,3 +317,13 @@
 
 * *02:07* Tests written for django ([916ee86](https://github.com/ineshbose/portion-mate/commit/916ee86c102e733d1c0e205d2d89d3194979bb24))
 * *14:30* Survey data ([c5132dc](https://github.com/ineshbose/portion-mate/commit/c5132dc48a252acb1f083322af5dc7a0cecb2448))
+
+## 06 April 2022
+
+* *17:56* Commit from GitHub Actions (Pull Dissertation Changes) ([f753ab2](https://github.com/ineshbose/portion-mate/commit/f753ab2fb509ed3cabff5e54b00300764968895a))
+* *21:55* Basic test added ([9278e52](https://github.com/ineshbose/portion-mate/commit/9278e5209241072750c9703cb7a9331d0abfbc53))
+
+## 08 April 2022
+
+* *13:00* Workflow added ([70c605a](https://github.com/ineshbose/portion-mate/commit/70c605a7e223aca3f425cb8b06975eb9e9866669))
+* *15:32* Wrap up ([a076185](https://github.com/ineshbose/portion-mate/commit/a07618559fdf5ed2bb47feffd15dab73309f1c55))
